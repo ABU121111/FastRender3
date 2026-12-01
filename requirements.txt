@@ -1,0 +1,44 @@
+# FastRender portable pinned requirements: Python 3.12, Linux, NVIDIA CUDA 13.0.
+# Ordinary Python packages use the TUNA domestic mirror. The two CUDA wheels
+# use the domestic SJTU PyTorch mirror.
+--index-url https://pypi.tuna.tsinghua.edu.cn/simple
+--extra-index-url https://mirror.sjtu.edu.cn/pytorch-wheels/cu130
+
+torch==2.10.0+cu130
+torchvision==0.25.0+cu130
+
+# DiffSynth-Studio 2.2.3, source commit 4f67cdf053341ee19a1995b99f3edce76ec11d1c.
+# Run pip from the repository root; this exact source is shipped with the code.
+./vendor/DiffSynth-Studio
+
+accelerate==1.16.0
+peft==0.22.0
+transformers==5.18.0
+av==19.0.2
+Pillow==13.0.0
+safetensors==0.8.0
+imageio==2.38.2
+imageio-ffmpeg==0.8.1
+modelscope==1.40.3
+sentencepiece==0.2.1
+protobuf==6.33.5
+entropack==0.1.8
+addict==2.4.0
+psutil==7.2.2
+filelock==4.2.1
+lpips==0.1.4
+
+# Direct runtime dependencies of DiffSynth and the local data tools.
+einops==0.8.2
+ftfy==6.3.1
+pandas==3.1.1
+numpy==2.5.4
+requests==2.34.2
+tqdm==4.70.1
+scipy==1.18.1
+PyYAML==6.0.4
+huggingface-hub==2.5.0
+tokenizers==0.23.3
+regex==2026.11.25
+urllib3==2.8.0
+certifi==2026.11.20

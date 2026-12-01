@@ -1,0 +1,2 @@
+# Compatibility alias; all four variants use the same pinned dependencies.
+-r requirements.txt
